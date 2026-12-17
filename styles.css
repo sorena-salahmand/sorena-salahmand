@@ -33,6 +33,7 @@ h1 span+span{animation-delay:.15s;background:linear-gradient(100deg,#fff,var(--s
 .btn:hover{border-color:var(--silver);transform:translateY(-2px)}
 .btn.primary{background:var(--blue);border-color:var(--blue);color:#04112B}
 .btn.primary:hover{background:#6BA6FF;border-color:#6BA6FF}
+.ph{color:var(--mute);font-style:italic}
 
 .wrap{max-width:1080px;margin:0 auto;padding:112px clamp(20px,5vw,40px) 0}
 h2{font:400 clamp(2.2rem,5vw,3.4rem)/1.05 var(--serif);letter-spacing:-.015em;padding-bottom:18px;margin-bottom:34px;border-bottom:1px solid var(--line);position:relative}
@@ -81,9 +82,11 @@ h2::after{content:"";position:absolute;left:0;bottom:-1px;width:64px;height:2px;
 .media b{display:block;font:400 1.4rem var(--serif)}
 .media span{color:var(--mute);font-size:.95rem}
 
-.photo{max-width:720px}
-.photo img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
-.photo figcaption{margin-top:12px;color:var(--mute);font-size:.95rem}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.slot{aspect-ratio:4/3;border:1px dashed rgba(197,204,216,.35);border-radius:14px;display:grid;place-items:center;text-align:center;color:var(--mute);padding:0;font-size:.95rem;overflow:hidden}
+.slot img{width:100%;height:100%;object-fit:cover}
+.slot small{color:#6F7B92}
+code{background:var(--navy2);padding:2px 6px;border-radius:5px;font-size:.9em}
 .contact{padding-bottom:120px}
 footer{border-top:1px solid var(--line);padding:28px;text-align:center;color:var(--mute);font-size:.9rem}
 
@@ -92,7 +95,7 @@ footer{border-top:1px solid var(--line);padding:28px;text-align:center;color:var
  .links{position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;padding:8px 20px 16px;background:rgba(5,10,24,.97);border-bottom:1px solid var(--line);display:none}
  .links.open{display:flex}
  .links a{padding:12px 0}
- .two,.awards,.cards,.meta,.facts.wide{grid-template-columns:1fr}
+ .two,.awards,.cards,.meta,.facts.wide,.grid{grid-template-columns:1fr}
  .roles li{padding:0 12px}
  .matrix{opacity:.45;right:-30%}
  .wrap{padding-top:84px}
